@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# prepared V-D4RL data (about 2 GB), see experiments/prepare_vd4rl.py
+data/vd4rl/
+
+# outputs of training and evaluation; the checkpoints and results of the paper are tracked
+checkpoints/
+results/*
+!results/paper/
+out/
+logs/
+*.out
